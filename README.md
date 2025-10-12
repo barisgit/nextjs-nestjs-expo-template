@@ -84,7 +84,7 @@ pnpm dev
 ## 📂 Project Structure
 
 ```text
-nextjs-nestjs-expo-template/
+b9-golf-app/
 ├── apps/
 │   ├── backend/     # NestJS API server
 │   └── mobile/      # Expo React Native application (Web, iOS, Android)

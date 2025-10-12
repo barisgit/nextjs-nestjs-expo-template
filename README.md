@@ -87,8 +87,7 @@ pnpm dev
 nextjs-nestjs-expo-template/
 ├── apps/
 │   ├── backend/     # NestJS API server
-│   ├── web/         # Next.js web application
-│   └── mobile/      # Expo React Native application
+│   └── mobile/      # Expo React Native application (Web, iOS, Android)
 ├── packages/
 │   ├── analytics/   # PostHog analytics integration
 │   ├── db/          # Database models and TypeORM configuration

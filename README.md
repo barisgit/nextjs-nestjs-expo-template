@@ -1,3 +1,5 @@
+
+
 # Next.js + NestJS + Expo Monorepo Template
 
 <div align="center">
@@ -48,7 +50,7 @@ A modern full-stack, type-safe monorepo template with real-time capabilities and
 
 - Node.js (v18+)
 - PostgreSQL
-- pnpm (`npm install -g pnpm`)
+- pnpm v10 (`npm install -g pnpm@10.9.0`)
 
 ### One-click Setup
 
